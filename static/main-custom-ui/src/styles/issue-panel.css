@@ -1,0 +1,114 @@
+/*
+ * THELIVU (தெளிவு) Jira Issue Panel Styles
+ * Compact layout tuned for Jira's medium issuePanel viewport.
+ */
+
+.tl-issue-panel {
+  padding: 12px;
+  background-color: var(--thelivu-bg);
+  color: var(--thelivu-text);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tl-issue-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  background-color: var(--thelivu-surface);
+  border: 1px solid var(--thelivu-border);
+  border-radius: var(--thelivu-radius-md);
+}
+
+.tl-issue-section {
+  background-color: var(--thelivu-surface);
+  border: 1px solid var(--thelivu-border);
+  border-radius: var(--thelivu-radius-md);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tl-issue-section__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tl-issue-section__title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--thelivu-text);
+}
+
+.tl-issue-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tl-issue-kv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--thelivu-border);
+}
+
+.tl-issue-kv__item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tl-issue-kv__label {
+  font-size: 11px;
+  color: var(--thelivu-text-muted);
+}
+
+.tl-issue-kv__value {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--thelivu-text);
+  overflow-wrap: anywhere;
+}
+
+.tl-issue-empty {
+  font-size: 12px;
+  color: var(--thelivu-text-muted);
+  padding: 8px 10px;
+  border: 1px dashed var(--thelivu-border-strong);
+  border-radius: var(--thelivu-radius-sm);
+  background-color: var(--thelivu-bg);
+}
+
+.tl-issue-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--thelivu-text-secondary);
+  padding: 6px 0;
+}
+
+.tl-issue-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--thelivu-radius-sm);
+  border: 1px solid var(--thelivu-blocked-border);
+  background-color: var(--thelivu-blocked-bg);
+  color: var(--thelivu-blocked-text);
+  font-size: 12px;
+}

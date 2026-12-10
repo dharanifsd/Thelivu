@@ -1,0 +1,407 @@
+/*
+ * THELIVU (தெளிவு) Design System Tokens & Base Styles
+ * Shared across both Forge Custom UI entry points (Admin Page & Issue Panel).
+ */
+
+:root {
+  /* Brand & Accent Palette (Indigo) */
+  --thelivu-accent: #4f46e5;
+  --thelivu-accent-hover: #4338ca;
+  --thelivu-accent-soft: #eef2ff;
+  --thelivu-accent-border: #c7d2fe;
+
+  /* Sidebar Dark Navy / Charcoal */
+  --thelivu-sidebar-bg: #0f172a;
+  --thelivu-sidebar-surface: #1e293b;
+  --thelivu-sidebar-border: rgba(148, 163, 184, 0.14);
+  --thelivu-sidebar-text: #cbd5e1;
+  --thelivu-sidebar-text-muted: #94a3b8;
+  --thelivu-sidebar-text-active: #ffffff;
+
+  /* Light Content Surfaces */
+  --thelivu-bg: #f8fafc;
+  --thelivu-surface: #ffffff;
+  --thelivu-surface-muted: #f1f5f9;
+  --thelivu-border: #e2e8f0;
+  --thelivu-border-strong: #cbd5e1;
+
+  /* Typography Colors */
+  --thelivu-text: #0f172a;
+  --thelivu-text-secondary: #475569;
+  --thelivu-text-muted: #64748b;
+
+  /* Semantic Status Colors */
+  --thelivu-ready-bg: #ecfdf5;
+  --thelivu-ready-text: #047857;
+  --thelivu-ready-border: #a7f3d0;
+
+  --thelivu-risk-bg: #fffbeb;
+  --thelivu-risk-text: #b45309;
+  --thelivu-risk-border: #fde68a;
+
+  --thelivu-blocked-bg: #fef2f2;
+  --thelivu-blocked-text: #b91c1c;
+  --thelivu-blocked-border: #fecaca;
+
+  --thelivu-info-bg: #eff6ff;
+  --thelivu-info-text: #1d4ed8;
+  --thelivu-info-border: #bfdbfe;
+
+  /* Radii & Shadows */
+  --thelivu-radius-sm: 6px;
+  --thelivu-radius-md: 8px;
+  --thelivu-radius-lg: 12px;
+  --thelivu-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --thelivu-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --thelivu-shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.1), 0 4px 10px -6px rgba(15, 23, 42, 0.06);
+
+  /* Typography */
+  --thelivu-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --thelivu-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--thelivu-bg);
+  color: var(--thelivu-text);
+  font-family: var(--thelivu-font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* Badges & Status Pills */
+.tl-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  border: 1px solid transparent;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.tl-badge--ready {
+  background-color: var(--thelivu-ready-bg);
+  color: var(--thelivu-ready-text);
+  border-color: var(--thelivu-ready-border);
+}
+
+.tl-badge--at-risk {
+  background-color: var(--thelivu-risk-bg);
+  color: var(--thelivu-risk-text);
+  border-color: var(--thelivu-risk-border);
+}
+
+.tl-badge--blocked {
+  background-color: var(--thelivu-blocked-bg);
+  color: var(--thelivu-blocked-text);
+  border-color: var(--thelivu-blocked-border);
+}
+
+.tl-badge--info {
+  background-color: var(--thelivu-info-bg);
+  color: var(--thelivu-info-text);
+  border-color: var(--thelivu-info-border);
+}
+
+.tl-badge--accent {
+  background-color: var(--thelivu-accent-soft);
+  color: var(--thelivu-accent);
+  border-color: var(--thelivu-accent-border);
+}
+
+.tl-badge--neutral {
+  background-color: var(--thelivu-surface-muted);
+  color: var(--thelivu-text-secondary);
+  border-color: var(--thelivu-border);
+}
+
+.tl-badge--demo {
+  background-color: #fefce8;
+  color: #854d0e;
+  border-color: #fde047;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Buttons */
+.tl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--thelivu-radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid var(--thelivu-border-strong);
+  background-color: var(--thelivu-surface);
+  color: var(--thelivu-text);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.tl-btn:hover {
+  background-color: var(--thelivu-surface-muted);
+  border-color: #94a3b8;
+}
+
+.tl-btn:focus-visible {
+  outline: 2px solid var(--thelivu-accent);
+  outline-offset: 2px;
+}
+
+.tl-btn:disabled,
+button:disabled,
+select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.tl-btn--primary:disabled {
+  background-color: var(--thelivu-accent);
+  border-color: var(--thelivu-accent);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--thelivu-accent);
+  outline-offset: 2px;
+}
+
+textarea {
+  font-family: inherit;
+}
+
+.tl-btn--primary {
+  background-color: var(--thelivu-accent);
+  border-color: var(--thelivu-accent);
+  color: #ffffff;
+}
+
+.tl-btn--primary:hover {
+  background-color: var(--thelivu-accent-hover);
+  border-color: var(--thelivu-accent-hover);
+}
+
+.tl-btn--sm {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.tl-btn--ghost {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--thelivu-text-secondary);
+}
+
+.tl-btn--ghost:hover {
+  background-color: var(--thelivu-surface-muted);
+  color: var(--thelivu-text);
+  border-color: transparent;
+}
+
+/* Feedback States (Loading / Empty / Error / Demo Banner) */
+.tl-demo-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--thelivu-radius-md);
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  font-size: 13px;
+}
+
+.tl-live-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--thelivu-radius-md);
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 13px;
+}
+
+.tl-issue-link {
+  text-decoration: none;
+  color: var(--thelivu-accent);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.tl-issue-link:hover {
+  border-color: var(--thelivu-accent);
+  background-color: var(--thelivu-accent-soft);
+}
+
+.tl-demo-banner__left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tl-demo-banner__title {
+  font-weight: 600;
+}
+
+.tl-state-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px 20px;
+  border: 1px dashed var(--thelivu-border-strong);
+  border-radius: var(--thelivu-radius-md);
+  background-color: var(--thelivu-surface);
+  color: var(--thelivu-text-secondary);
+}
+
+.tl-state-box--error {
+  border-style: solid;
+  border-color: var(--thelivu-blocked-border);
+  background-color: var(--thelivu-blocked-bg);
+  color: var(--thelivu-blocked-text);
+}
+
+.tl-state-box__icon {
+  margin-bottom: 10px;
+  color: var(--thelivu-text-muted);
+}
+
+.tl-state-box--error .tl-state-box__icon {
+  color: var(--thelivu-blocked-text);
+}
+
+.tl-state-box__title {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--thelivu-text);
+}
+
+.tl-state-box--error .tl-state-box__title {
+  color: var(--thelivu-blocked-text);
+}
+
+.tl-state-box__message {
+  margin: 0 0 14px;
+  font-size: 13px;
+  max-width: 440px;
+}
+
+.tl-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--thelivu-border);
+  border-top-color: var(--thelivu-accent);
+  border-radius: 50%;
+  animation: tl-spin 0.75s linear infinite;
+}
+
+.tl-spinner--sm {
+  width: 14px;
+  height: 14px;
+  border-width: 2px;
+}
+
+@keyframes tl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.tl-mono {
+  font-family: var(--thelivu-font-mono);
+}
+
+.tl-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shared enterprise callout & spacing utilities */
+.tl-stack-sm {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tl-stack-md {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tl-inline-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tl-callout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  border-radius: var(--thelivu-radius-sm);
+  border: 1px solid var(--thelivu-border);
+  background-color: var(--thelivu-bg);
+  font-size: 12px;
+  color: var(--thelivu-text-secondary);
+}
+
+.tl-callout--warn {
+  background-color: var(--thelivu-risk-bg);
+  border-color: var(--thelivu-risk-border);
+  color: var(--thelivu-risk-text);
+}
+
+.tl-callout--info {
+  background-color: var(--thelivu-info-bg);
+  border-color: var(--thelivu-info-border);
+  color: var(--thelivu-info-text);
+}
+
+.tl-callout--accent {
+  background-color: var(--thelivu-accent-soft);
+  border-color: var(--thelivu-accent-border);
+  color: var(--thelivu-text);
+}

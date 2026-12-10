@@ -1,0 +1,28 @@
+node_modules/
+.idea/
+.vscode/
+
+# Forge credentials & local state
+/.forge/
+.forge/
+
+# Environment & token files
+.env
+.env.*
+*.local
+.npmrc
+
+# Keys & certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Build & temporary artifacts
+static/main-custom-ui/build/
+dist/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

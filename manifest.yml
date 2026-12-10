@@ -1,0 +1,42 @@
+modules:
+  jira:adminPage:
+    - key: jira-admin-page
+      resource: main-custom-ui/entry
+      resolver:
+        function: resolver
+      title: Admin page
+  jira:issuePanel:
+    - key: jira-issue-panel
+      resource: main-custom-ui/entry-2
+      resolver:
+        function: resolver-2
+      viewportSize: medium
+      title: Issue panel
+      icon: https://developer.atlassian.com/platform/forge/images/issue-panel-icon.svg
+  llm:
+    - key: release-analyst-llm
+      model:
+        - claude
+  function:
+    - key: resolver
+      handler: jira-admin-page.handler
+    - key: resolver-2
+      handler: jira-issue-panel.handler
+resources:
+  - key: main-custom-ui
+    path: static/main-custom-ui/build
+    entry:
+      entry: jira-admin-page.html
+      entry-2: jira-issue-panel.html
+permissions:
+  scopes:
+    - read:jira-work
+    - read:graph:user:atlassian
+    - read:graph:team:atlassian
+    - read:graph:issue:jira
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/fbbbf4db-2ec6-4848-bd13-1aee924a55a6
